@@ -7,7 +7,7 @@ Software Engineer | Full Stack Developer
 </h3>
 
 <p align="center">
-Building scalable backend systems with Node.js, Express.js, Spring Boot, and modern software engineering practices.
+Building scalable Frontend and backend systems and with Node.js, Express.js, Spring Boot , React Js , Next js ,HTML, CSS , and modern software engineering practices.
 </p>
 
 <p align="center">
