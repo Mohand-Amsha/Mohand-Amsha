@@ -3,7 +3,7 @@ Hi 👋, I'm Mohanad Amsha
 </h1>
 
 <h3 align="center">
-Software Engineer | Backend Developer
+Software Engineer | Full Stack Developer
 </h3>
 
 <p align="center">
@@ -20,7 +20,7 @@ Building scalable backend systems with Node.js, Express.js, Spring Boot, and mod
 
 # 👨‍💻 About Me
 
-I'm a Software Engineer passionate about backend development and designing scalable, maintainable software systems.
+I'm a Software Engineer passionate about Front end and backend development and designing scalable, maintainable software systems.
 
 I enjoy transforming ideas into reliable applications by applying clean architecture principles, writing clean code, and following software engineering best practices.
 
